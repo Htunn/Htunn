@@ -11,13 +11,7 @@
 <a href="https://hub.docker.com/u/htunnthuthu"><img src="https://img.shields.io/badge/Docker%20Hub-black?style=flat-square&logo=docker&logoColor=white" alt="Docker Hub"/></a>
 <a href="https://www.credly.com/users/htunn"><img src="https://img.shields.io/badge/Credly-black?style=flat-square&logo=credly&logoColor=white" alt="Credly"/></a>
 <a href="https://www.simpleportchecker.com/"><img src="https://img.shields.io/badge/Simple%20Port%20Checker-black?style=flat-square&logo=vercel&logoColor=white" alt="Simple Port Checker"/></a>
-<a href="https://github.com/Htunn?tab=repositories"><img src="https://img.shields.io/badge/Repositories-31-black?style=flat-square&logo=github" alt="Repositories"/></a>
-
-<br/><br/>
-
-<a href="https://github.com/Htunn">
-    <img src="https://github-stats-alpha.vercel.app/api?username=Htunn&cc=22272e&tc=37BCF6&ic=fff&bc=0000" alt="GitHub Stats"/>
-</a>
+<a href="https://github.com/Htunn?tab=followers"><img src="https://img.shields.io/github/followers/Htunn?style=flat-square&logo=github&label=Followers&labelColor=black&color=black" alt="Followers"/></a>
 
 </div>
 
@@ -100,34 +94,50 @@ As an active **open-source author**, I build tools that automate compliance, str
 
 ## Selected Open Source
 
-> Production-grade tools at the intersection of **AI, security, and platform engineering** — designed to be deployed inside real enterprises. Pinned and most-active repos, updated from [github.com/Htunn](https://github.com/Htunn).
+> Production-grade tools at the intersection of **AI, security, and platform engineering** — a curated selection, not a full list. More at [github.com/Htunn?tab=repositories](https://github.com/Htunn?tab=repositories).
 
-<table style="table-layout:fixed;width:100%">
-<tr><th colspan="3">AI Agents & AIOps</th></tr>
-<tr><th width="34%">Project</th><th width="14%">Stars</th><th width="52%">Stack / Links</th></tr>
-<tr><td><a href="https://github.com/Htunn/offensive-ai">offensive-ai <i>(offsec-ai on PyPI)</i></a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/offensive-ai?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/CLI-black?style=flat-square"> <img src="https://img.shields.io/badge/MCP-black?style=flat-square"> <a href="https://pypi.org/project/offsec-ai/"><img src="https://img.shields.io/badge/PyPi-black?style=flat-square&logo=pypi"></a></td></tr>
-<tr><td><a href="https://github.com/Htunn/aiops-orchestrator">aiops-orchestrator</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/aiops-orchestrator?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi"> <img src="https://img.shields.io/badge/MCP-black?style=flat-square"></td></tr>
-<tr><td><a href="https://github.com/Htunn/aiops-platform-agent">aiops-platform-agent</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/aiops-platform-agent?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/.NET%208-black?style=flat-square&logo=dotnet"> <img src="https://img.shields.io/badge/A2A%20Protocol-black?style=flat-square"> <img src="https://img.shields.io/badge/Windows%20%2F%20Linux-black?style=flat-square&logo=linux"></td></tr>
-<tr><td><a href="https://github.com/Htunn/invoke-sunstrike">invoke-sunstrike</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/invoke-sunstrike?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Go-black?style=flat-square&logo=go"> <img src="https://img.shields.io/badge/Ollama-black?style=flat-square&logo=ollama"> <img src="https://img.shields.io/badge/GitHub%20Models-black?style=flat-square&logo=github"></td></tr>
-<tr><td><a href="https://github.com/Htunn/InferMesh">InferMesh</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/InferMesh?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/RAG-black?style=flat-square"> <img src="https://img.shields.io/badge/Multi--Provider-black?style=flat-square"></td></tr>
-<tr><td><a href="https://github.com/Htunn/simple-cicd-translator">simple-cicd-translator</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/simple-cicd-translator?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/Multi--LLM-black?style=flat-square"></td></tr>
-</table>
-
-<table style="table-layout:fixed;width:100%">
-<tr><th colspan="3">Platform, Security & Compliance</th></tr>
-<tr><th width="34%">Project</th><th width="14%">Stars</th><th width="52%">Stack / Links</th></tr>
-<tr><td><a href="https://github.com/Htunn/Open-Compliance-Platform">Open-Compliance-Platform</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/Open-Compliance-Platform?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Compliance-black?style=flat-square"> <img src="https://img.shields.io/badge/IM8%20%2F%20OWASP%20%2F%20NIST-black?style=flat-square"></td></tr>
-<tr><td><a href="https://github.com/Htunn/ansible-inspec">ansible-inspec</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/ansible-inspec?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/Ansible-black?style=flat-square&logo=ansible"> <img src="https://img.shields.io/badge/InSpec-black?style=flat-square"></td></tr>
-<tr><td><a href="https://github.com/Htunn/simple-waf-scanner">simple-waf-scanner</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/simple-waf-scanner?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Rust-black?style=flat-square&logo=rust"></td></tr>
-<tr><td><a href="https://github.com/Htunn/simple-service-bus">simple-service-bus</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/simple-service-bus?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Go-black?style=flat-square&logo=go"> <img src="https://img.shields.io/badge/TypeScript-black?style=flat-square&logo=typescript"> <img src="https://img.shields.io/badge/gRPC%20%2F%20Kafka%20%2F%20MQTT-black?style=flat-square"></td></tr>
-<tr><td><a href="https://github.com/Htunn/simple-faceid">simple-faceid</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/simple-faceid?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Python-black?style=flat-square&logo=python"> <img src="https://img.shields.io/badge/OpenCV-black?style=flat-square&logo=opencv"></td></tr>
-</table>
-
-<table style="table-layout:fixed;width:100%">
-<tr><th colspan="3">Data Engineering & ML</th></tr>
-<tr><th width="34%">Project</th><th width="14%">Stars</th><th width="52%">Stack / Links</th></tr>
-<tr><td><a href="https://github.com/Htunn/Data-Engineering">Data-Engineering — 30 Databricks modules</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/Data-Engineering?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Databricks-black?style=flat-square&logo=databricks"> <img src="https://img.shields.io/badge/Delta%20Lake-black?style=flat-square"> <img src="https://img.shields.io/badge/Unity%20Catalog-black?style=flat-square"> <img src="https://img.shields.io/badge/MLflow-black?style=flat-square&logo=mlflow"> <img src="https://img.shields.io/badge/PySpark-black?style=flat-square&logo=apachespark"></td></tr>
-<tr><td><a href="https://github.com/Htunn/ml-training">ml-training</a></td><td><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/ml-training?style=flat-square&labelColor=black"/></td><td><img src="https://img.shields.io/badge/Jupyter-black?style=flat-square&logo=jupyter"> <img src="https://img.shields.io/badge/NumPy-black?style=flat-square&logo=numpy"> <img src="https://img.shields.io/badge/scikit--learn-black?style=flat-square&logo=scikitlearn"></td></tr>
+<table>
+<tr><th align="left" width="24%">Project</th><th align="left" width="52%">What it does</th><th align="left" width="24%">Stack</th></tr>
+<tr>
+<td><a href="https://github.com/Htunn/offensive-ai"><b>offensive-ai</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/offensive-ai?style=flat-square&labelColor=black"/></td>
+<td>Python library and CLI (<a href="https://pypi.org/project/offsec-ai/"><code>offsec-ai</code> on PyPI</a>) combining classic network recon with AI/LLM security testing.</td>
+<td><sub>Python · CLI · MCP</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Htunn/Data-Engineering"><b>Data-Engineering</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/Data-Engineering?style=flat-square&labelColor=black"/></td>
+<td>Medallion architecture (Bronze/Silver/Gold) on Databricks with Delta Lake, Unity Catalog, and MLflow — 30 hands-on modules.</td>
+<td><sub>Databricks · Delta Lake · PySpark</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Htunn/aiops-orchestrator"><b>aiops-orchestrator</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/aiops-orchestrator?style=flat-square&labelColor=black"/></td>
+<td>Multi-channel AI agent for AIOps, Kubernetes management, and automated remediation with GitHub Models and Gemini backends.</td>
+<td><sub>Python · FastAPI · MCP</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Htunn/invoke-sunstrike"><b>invoke-sunstrike</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/invoke-sunstrike?style=flat-square&labelColor=black"/></td>
+<td>AI-powered penetration-testing framework with dual engines — GitHub Models (GPT-4o / GPT-5) and local Ollama (Gemma, Llama 3).</td>
+<td><sub>Go · Ollama</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Htunn/Arcana"><b>Arcana</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/Arcana?style=flat-square&labelColor=black"/></td>
+<td>Spec-driven development framework for AI agents — shared role definitions for Claude Code and GitHub Copilot.</td>
+<td><sub>Shell · Agents · SDD</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Htunn/ShiftLite"><b>ShiftLite</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/ShiftLite?style=flat-square&labelColor=black"/></td>
+<td>Self-service developer platform that turns a Git repository into a running, routable app on Kubernetes and k3s.</td>
+<td><sub>Rust · React · Kubernetes</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Htunn/Open-Compliance-Platform"><b>Open-Compliance-Platform</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/Open-Compliance-Platform?style=flat-square&labelColor=black"/></td>
+<td>Compliance automation platform that transpiles InSpec profiles into native Ansible playbooks (IM8 / OWASP / NIST).</td>
+<td><sub>Python · Ansible · InSpec</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Htunn/aiops-platform-agent"><b>aiops-platform-agent</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/aiops-platform-agent?style=flat-square&labelColor=black"/></td>
+<td>Cross-platform .NET 8 endpoint agent (Windows Service / systemd) speaking a custom Agent-to-Agent (A2A) protocol.</td>
+<td><sub>C# · .NET 8 · A2A</sub></td>
+</tr>
 </table>
 
 <br/>
@@ -238,8 +248,6 @@ As an active **open-source author**, I build tools that automate compliance, str
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=htunn&theme=tokyonight" alt="Profile Details"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=htunn&theme=tokyonight" alt="Repos per Language"/>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=htunn&theme=tokyonight" alt="Most Commit Language"/>
 
