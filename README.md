@@ -47,7 +47,7 @@ As an active **open-source author**, I build tools that automate compliance, str
 <td width="50%" valign="top">
 
 #### &nbsp;Platform Engineering, IDPs & SRE
-- Self-service **Internal Developer Platforms** that boost developer velocity
+- Self-service **Internal Developer Platforms** and golden-path tooling
 - Vendor-agnostic **multi-cloud** strategy across AWS & Azure (Terraform, Ansible)
 - Container orchestration and service mesh at enterprise scale
 - SRE practices — SLOs, error budgets, golden paths, paved roads
@@ -60,7 +60,7 @@ As an active **open-source author**, I build tools that automate compliance, str
 
 #### &nbsp;Enterprise DevSecOps
 - Organization-wide secure pipelines and compliance automation (**IM8, OWASP, CIS, NIST**)
-- Supply-chain security (**SBOM, SAST/DAST, SCA**) — **60%+ MTTR reduction**
+- Supply-chain security — **SBOM, SAST/DAST, SCA**
 - Cloud security: CSPM, CWPP, CNAPP, ZTNA, SASE
 - AI/LLM threat modeling — OWASP LLM Top 10
 - Zero-trust IAM and passwordless authentication
@@ -114,19 +114,24 @@ As an active **open-source author**, I build tools that automate compliance, str
 <td><sub>Python · FastAPI · MCP</sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Htunn/invoke-sunstrike"><b>invoke-sunstrike</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/invoke-sunstrike?style=flat-square&labelColor=black"/></td>
-<td>AI-powered penetration-testing framework with dual engines — GitHub Models (GPT-4o / GPT-5) and local Ollama (Gemma, Llama 3).</td>
-<td><sub>Go · Ollama</sub></td>
+<td><a href="https://github.com/Htunn/mcp-gateway"><b>mcp-gateway</b></a><br/><a href="https://www.npmjs.com/package/@htunn/mcp-gateway"><img alt="npm" src="https://img.shields.io/npm/v/@htunn/mcp-gateway?style=flat-square&labelColor=black"/></a></td>
+<td>Governed Model Context Protocol gateway (<a href="https://www.npmjs.com/package/@htunn/mcp-gateway"><code>@htunn/mcp-gateway</code> on npm</a>) that exposes legacy Node.js, SOAP/XML, REST and CLI systems as MCP tools behind a fixed policy pipeline — auth, approval, redaction, and a tamper-evident audit log.</td>
+<td><sub>TypeScript · MCP · Node.js</sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Htunn/Arcana"><b>Arcana</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/Arcana?style=flat-square&labelColor=black"/></td>
-<td>Spec-driven development framework for AI agents — shared role definitions for Claude Code and GitHub Copilot.</td>
-<td><sub>Shell · Agents · SDD</sub></td>
+<td><a href="https://github.com/Htunn/InferMesh"><b>InferMesh</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/InferMesh?style=flat-square&labelColor=black"/></td>
+<td>Multi-provider LLM inference gateway and local RAG stack — Ollama, Gemini, OpenAI, Claude and vLLM behind one streaming API, with pgvector retrieval, prefix caching, and Prometheus/Grafana observability.</td>
+<td><sub>Python · FastAPI · pgvector</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Htunn/ShiftLite"><b>ShiftLite</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/ShiftLite?style=flat-square&labelColor=black"/></td>
 <td>Self-service developer platform that turns a Git repository into a running, routable app on Kubernetes and k3s.</td>
 <td><sub>Rust · React · Kubernetes</sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Htunn/invoke-sunstrike"><b>invoke-sunstrike</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/invoke-sunstrike?style=flat-square&labelColor=black"/></td>
+<td>AI-powered penetration-testing framework with dual engines — GitHub Models (GPT-4o / GPT-5) and local Ollama (Gemma, Llama 3).</td>
+<td><sub>Go · Ollama</sub></td>
 </tr>
 <tr>
 <td><a href="https://github.com/Htunn/Open-Compliance-Platform"><b>Open-Compliance-Platform</b></a><br/><img alt="Stars" src="https://img.shields.io/github/stars/Htunn/Open-Compliance-Platform?style=flat-square&labelColor=black"/></td>
@@ -148,7 +153,7 @@ As an active **open-source author**, I build tools that automate compliance, str
 - **Multi-cloud strategy** — Defined vendor-agnostic AWS + Azure architectures preventing lock-in while optimizing large-scale cloud spend.
 - **Platform engineering** — Built and scaled Internal Developer Platforms enabling self-service infrastructure, reducing deployment time by **~70%** while maintaining security & compliance.
 - **GenAI productionization** — Translated AI research into governed enterprise systems with LLMOps, observability, and model risk management.
-- **OSS authorship** — Published production-grade tooling in **Python, Go, and Rust** spanning AI agents, compliance, and security testing.
+- **OSS authorship** — Published production-grade tooling in **Python, TypeScript, Rust, Go, and C#** spanning AI agents, MCP governance, inference gateways, compliance, and security testing.
 
 <br/>
 
