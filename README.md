@@ -21,7 +21,7 @@
 
 ## About
 
-> Principal Architect & Advisor with **10+ years** of leadership at the intersection of high-velocity cloud platforms, automated security, and data ecosystems. I translate complex technical innovation — **GenAI, AIOps, agentic systems, and LLMOps** — into resilient corporate infrastructure that drives business growth while maintaining strict enterprise governance.
+> Platform Architect & Advisor with **10+ years** of leadership at the intersection of high-velocity cloud platforms, automated security, and data ecosystems. I translate complex technical innovation — **GenAI, AIOps, agentic systems, and LLMOps** — into resilient corporate infrastructure that drives business growth while maintaining strict enterprise governance.
 
 My career is defined by spearheading organization-wide transformations, establishing global engineering standards, and acting as a **technical force multiplier** — bridging executive leadership and engineering teams to balance innovation with regulatory compliance.
 
