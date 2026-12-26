@@ -31,12 +31,10 @@ More repositories: [github.com/Htunn?tab=repositories](https://github.com/Htunn?
 | Category | Technologies |
 |---|---|
 | **Languages & Frameworks** | Python · TypeScript · Go · Rust · C# · .NET 8 · FastAPI · Node.js · React |
-| **AI · GenAI · Agentic** | Azure OpenAI · OpenAI · Anthropic · Gemini · GitHub Models · Ollama · LangChain · MCP · Hugging Face |
-| **ML · Data** | PyTorch · TensorFlow · scikit-learn · NumPy · Pandas · Jupyter |
-| **Data Engineering · Databricks** | Databricks · Apache Spark · Delta Lake · Unity Catalog · MLflow · Lakeflow |
-| **Cloud & Platform** | AWS · Azure · Kubernetes · Docker · Terraform · Ansible · Helm |
-| **DevSecOps & Observability** | GitHub Actions · Jenkins · GitLab CI · ArgoCD · Grafana · Prometheus · OpenTelemetry · Linux |
-| **Security & Compliance** | OWASP · NIST · CIS · SBOM · SAST/DAST · Zero Trust |
+| **AI · GenAI · Agentic** | OpenAI · Anthropic · Gemini · GitHub Models · Ollama · MCP · pgvector · vLLM |
+| **Data Engineering** | Databricks · Apache Spark · Delta Lake · Unity Catalog · MLflow |
+| **Cloud & Platform** | AWS · Azure · Kubernetes · k3s · Docker · Terraform · Ansible · Helm |
+| **Observability & Security** | GitHub Actions · ArgoCD · Grafana · Prometheus · OpenTelemetry · OWASP · NIST · InSpec · SBOM · SAST/DAST · Linux |
 
 ### GitHub Activity
 
@@ -51,4 +49,4 @@ More repositories: [github.com/Htunn?tab=repositories](https://github.com/Htunn?
 - Utilities: [simpleportchecker.com](https://www.simpleportchecker.com/)
 - Profile & work history: [linkedin.com/in/htunnthuthu](https://www.linkedin.com/in/htunnthuthu/)
 
-Open to [open issues](https://github.com/search?q=user%3AHtunn+is%3Aissue+is%3Aopen&type=issues), PRs, and OSS collaborations.
+Open to [issues](https://github.com/search?q=user%3AHtunn+is%3Aissue+is%3Aopen&type=issues), PRs, and OSS collaborations.
