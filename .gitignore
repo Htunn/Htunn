@@ -45,4 +45,4 @@ venv/
 *.py
 *.txt
 *.bak
-
+specs/*
